@@ -125,8 +125,8 @@ export function Footer() {
             <div className="flex gap-4">
               <p className="text-sm text-muted-foreground">
                 Vytvoril{" "}
-                <Link href="https://haze.sk" className="hover:underline">
-                  <span className="text-primary">HAZE</span>Design
+                <Link href="https://www.instagram.com/sbstnhaze" className="hover:underline">
+                  <span className="text-primary">HAZE</span>
                 </Link>
               </p>
             </div>
